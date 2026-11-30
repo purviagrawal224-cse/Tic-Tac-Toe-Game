@@ -1,0 +1,54 @@
+body{
+    background-image: url('https://media.istockphoto.com/id/2196130469/vector/light-background-with-bokeh-abstract-golden-glitter-texture-beige-gradient-with-glow-ivory.jpg?s=612x612&w=0&k=20&c=X6AVI0gxQxuSEpuC_Wqx0S6MD2dPLdCS4I_E1uvy-HU=');
+    background-size: cover;
+}
+
+h1{
+    font-style: italic;
+    color: blue;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#main{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    border: 2px solid black;
+    background-color: lightgray;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.cells{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+h2{
+    color: red;
+}
+
+button{
+    height: 40px;
+    width: 70px;
+    font-size: 16px;
+    color: blueviolet;
+    font-weight: bold;
+    background-color: transparent;
+    border: 1px solid blueviolet;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
